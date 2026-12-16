@@ -1,5 +1,7 @@
 # RedCat Spookkasteel, Nintendo DS version
 
+**Full functional parity testing against the original has not been run.** This port is not 100% checked. The DS version has not been systematically compared with the PC original.
+
 A separate DS version of RedCat Spookkasteel, built from the data of the main port in `../RCSPOOK_NEW`.
 That folder is only read; nothing here changes it. The ROM is `redcat_ds.nds`. Version 0.1.0; see `CHANGELOG.md`.
 
